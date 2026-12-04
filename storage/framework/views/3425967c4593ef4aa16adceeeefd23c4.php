@@ -1,0 +1,2 @@
+<?php echo $__env->make('frontend.partials.pagination', ['paginator' => $paginator], array_diff_key(get_defined_vars(), ['__data' => 1, '__path' => 1]))->render(); ?>
+<?php /**PATH F:\...Website 2026\rcb.com.bd\correction_local_server\rcb.com.bd (03.12.26)\resources\views\backend\partials\pagination.blade.php ENDPATH**/ ?>
